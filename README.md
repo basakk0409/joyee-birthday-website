@@ -20,3 +20,4 @@ Open the local URL printed by Vite. For development preview controls, append `?p
 - See `PERSONALISATION_GUIDE.md` for details.
 
 The birthday unlock remains `2026-12-16T00:00:00+05:30`. The development preview is excluded from production builds. This is a client-side experience gate, not real file-level media security.
+"# Joyee-bday-site" 
